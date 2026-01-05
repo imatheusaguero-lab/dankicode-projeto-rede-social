@@ -1,0 +1,44 @@
+C:\xampp\htdocs\desenvolvimento-web-20-\projeto-rede-social-20
+│── .vscode
+│── DankiCode
+    │── Controllers
+        │── ComunidadeController.php
+        │── HomeController.php
+        │── PerfilController.php
+        │── RegistrarController.php
+    │── Models
+        │── HomeModel.php
+        │── UsuariosModel.php
+    │── Views
+        │── pages
+            │── images 
+                │── avatar.jpg
+                │── logodanki.svg
+                │── post-placeholder.png
+            │── includes
+                │── sidebar.php
+            │── styles
+                │── comunidade.css
+                │── feed.css
+                │── style.css
+            │── 404.php
+            │── comunidade.php
+            │── home.php
+            │── login.php
+            │── perfil.php
+            │── registrar.php
+        │── MainView.php
+    │── Application.php
+    │── Bcrypt.php
+    │── MySql.php
+    │── Utilidades.php
+│── /uploads
+│── /vendor 
+    │── /composer
+        │── ...
+        ...
+    │── autoload.php
+│── gitignore
+│── .htaccess
+│── composer.json
+│── index.php

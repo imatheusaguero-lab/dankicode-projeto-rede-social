@@ -3,5 +3,8 @@
         "psr-4":{
             "DankiCode\\":"DankiCode/"
         }
-    }
+    },
+    
+    "_comment": "Configuração para o Railway identificar que é um projeto PHP.",
+    "require": {}
 }
